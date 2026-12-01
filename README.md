@@ -1,7 +1,7 @@
 # Fire-and-Smoke-Detection
 Real Time Fire and Smoke Detection System used to classify and generate IoT alerts to the specified users
 
-# 📌 Project Overview
+ **📌 Project Overview**
 
     The Fire and Smoke Detection System with Severity Estimation and IoT-Based Alerts is an intelligent real-time surveillance solution designed to detect fire and smoke incidents using deep learning and computer vision techniques.
 
@@ -9,7 +9,7 @@ Real Time Fire and Smoke Detection System used to classify and generate IoT aler
 
     Based on the estimated severity level, the system can trigger automated alerts through an IoT-based notification mechanism, helping users respond quickly to potential fire hazards and minimize damage.
 
-# 🎯 Key Features
+** 🎯 Key Features**
 
     Real-Time Fire Detection: Identifies fire in live video streams and surveillance footage.
 
@@ -28,13 +28,11 @@ Real Time Fire and Smoke Detection System used to classify and generate IoT aler
 
 **Based on the calculated score, incidents are categorized into:**
 
-    Low: Minor detected fire or smoke activity.
-    
-    Medium: Moderate fire or smoke activity requiring attention.
-    
-    High: Significant detected activity requiring immediate attention.
+Low: Minor detected fire or smoke activity.
+Medium: Moderate fire or smoke activity requiring attention.
+High: Significant detected activity requiring immediate attention.
 
-# 🛠️ **Technologies Used**
+ 🛠️ **Technologies Used**
 
     Programming Language: Python
     Deep Learning: YOLO (Object Detection)
@@ -44,7 +42,7 @@ Real Time Fire and Smoke Detection System used to classify and generate IoT aler
     IoT Integration: IoT-based notification and alert mechanism
     Alert System: Automated incident notifications
 
-# 🔄 **System Workflow**
+ 🔄 **System Workflow**
 
     1. Capture input through a CCTV camera, webcam, or video stream.
     2. Process the incoming frames using OpenCV.
@@ -54,7 +52,7 @@ Real Time Fire and Smoke Detection System used to classify and generate IoT aler
     6. Classify the incident as Low, Medium, or High severity.
     7. Trigger IoT-based alerts based on the detected incident and its severity.
 
-# **🔮 Future Enhancements**
+ **🔮 Future Enhancements**
 
     Integration with multiple CCTV cameras for large-scale monitoring.
     GPS-based incident location tracking.
