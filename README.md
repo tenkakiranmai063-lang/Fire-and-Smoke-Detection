@@ -30,9 +30,9 @@ Based on the estimated severity level, the system can trigger automated alerts t
   
 ## **Based on the calculated score, incidents are categorized into:**
 
-Low: Minor detected fire or smoke activity.
-Medium: Moderate fire or smoke activity requiring attention.
-High: Significant detected activity requiring immediate attention.
+* Low: Minor detected fire or smoke activity.
+* Medium: Moderate fire or smoke activity requiring attention.
+* High: Significant detected activity requiring immediate attention.
 
 ## 🛠️ **Technologies Used**
 
