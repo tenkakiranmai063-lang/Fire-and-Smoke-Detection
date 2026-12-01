@@ -31,7 +31,7 @@ Based on the estimated severity level, the system can trigger automated alerts t
 - [Dataset Link] ("https://drive.google.com/file/d/1s1jW7ubuHui5eplrjdQke30fZXoVV9XW/view?usp=drive_link")
 
 ## **Colab Work**
-Google Colab is used in the project development. Used for traing and testing the model and also for enchancing the model performance.
+Google Colab is used in the project development. Used for training and testing the model and also for enchancing the model performance.
 Colab Link: https://colab.research.google.com/drive/1EmiBQTi_LbNYOuLkUeQJx411hEm_Od0x?usp=sharing
   
 ## **Based on the calculated score, incidents are categorized into:**
