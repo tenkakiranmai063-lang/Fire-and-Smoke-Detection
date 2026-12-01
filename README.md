@@ -62,9 +62,9 @@ Colab Link: https://colab.research.google.com/drive/1EmiBQTi_LbNYOuLkUeQJx411hEm
 
 ## **🔮 Future Enhancements**
 
-Integration with multiple CCTV cameras for large-scale monitoring.
-GPS-based incident location tracking.
-SMS, email, and mobile application notifications.
-Improved detection performance under varying lighting and environmental conditions.
-Historical incident logging and severity analytics dashboard.
-Integration with automated fire suppression systems.
+* Integration with multiple CCTV cameras for large-scale monitoring.
+* GPS-based incident location tracking.
+* SMS, email, and mobile application notifications.
+* Improved detection performance under varying lighting and environmental conditions.
+* Historical incident logging and severity analytics dashboard.
+* Integration with automated fire suppression systems.
